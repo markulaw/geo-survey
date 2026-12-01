@@ -1,6 +1,6 @@
-# What is Geo-survey?
+# What is Geo-survey Expert?
 
-Geo-survey is a tool for collecting user data in surveys which incorporate geographical or spatial elements, enabling the assessment and analysis of data in relation to specific locations or geographic areas. Its use is governed by [GNU Affero General Public License v3.0](https://github.com/markulaw/geo-survey/blob/main/LICENSE).
+Geo-survey Expert is a tool for collecting user data in surveys which incorporate geographical or spatial elements, enabling the assessment and analysis of data in relation to specific locations or geographic areas. As a unique feature, Geo-Survey Expert can analyse the credibility of collected responses. Its use is governed by [GNU Affero General Public License v3.0](https://github.com/markulaw/geo-survey/blob/main/LICENSE).
 
 The app can operate as a **spatial questionnaire tool**, which combines survey capabilities with digital mapping functionalities (i.e. questions are answered on the map), as well as **a simple survey platform** where questions are answered by clicking on predefined text strings or images. Combining these two functionalities provides the app with the flexibility to serves eg. as **an application for surveying and analyzing the spatial distribution of emotions**. Moreover, the application provides tools for **automated scoring and analysis of collected survey replies**.
 
