@@ -45,12 +45,12 @@ docker-compose logs -f
 docker-compose down
 ```
 
-To publish the application on a Web server (eg. using AWS), see the [Wiki](https://github.com/markulaw/geo-survey/wiki/How-to-launch-the-app#AWS).
+To publish the application on a Web server (eg. using AWS), see the [Wiki](https://github.com/markulaw/geo-survey/wiki/Installation-and-setup#aws).
 
 
 ## How to create a survey?
 
-Open the administration panel (/adminPanel) and click the 'Survey management ' tab.  In the section 'Add a new survey', upload a .json file prepared according to the [instructions](https://github.com/markulaw/geo-survey/wiki/How-to-create-a-geosurvey). If you wish to include images in the survey, upload them in the 'Image management' section under 'Add an image to the survey'. 
+Open the administration panel (/adminPanel) and click the 'Survey management ' tab.  In the section 'Add a new survey', upload a .json file prepared according to the [instructions](https://github.com/markulaw/geo-survey/wiki/Creating-a-geosurvey). If you wish to include images in the survey, upload them in the 'Image management' section under 'Add an image to the survey'. 
 
 <img src='https://github.com/markulaw/geo-survey/assets/62136542/5b1804e7-91cb-49bb-bc2c-73df45167bca' width="45%"/>
 
