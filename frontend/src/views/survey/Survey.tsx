@@ -633,9 +633,10 @@ const Survey = () => {
         calculatedMaxScore = maxScorePerQn;
       } else if (
         survey?.questions[questionIndex]?.answer.geometry?.type === "Polygon" &&
-        survey?.questions[questionIndex]?.answer.answerType === "LineString"
+        survey?.questions[questionIndex].answerType === "LineString"
       ) {
-        let line = survey?.questions[questionIndex]?.answer.geoJSON;
+        //let line = survey?.questions[questionIndex]?.answer.geoJSON;
+        let line = answer.geometry;
         let poly = survey?.questions[questionIndex]?.answer.geometry;
         const poly2 = feature(poly);
         var overlapping = lineSplit(feature(line), poly2);
@@ -679,9 +680,10 @@ const Survey = () => {
         calculatedMaxScore = maxScorePerQn;
       } else if (
         survey?.questions[questionIndex]?.answer.geometry?.type === "Polygon" &&
-        (survey?.questions[questionIndex]?.answer.answerType === "Polygon" || survey?.questions[questionIndex]?.answer.answerType === "Rectangle")
+        survey?.questions[questionIndex].answerType === "Polygon"
       ) {
-        let answerPoly = survey?.questions[questionIndex]?.answer.geoJSON;
+        //let answerPoly = survey?.questions[questionIndex]?.answer.geoJSON;
+        let answerPoly = answer.geometry;
         let questionPoly = survey?.questions[questionIndex]?.answer.geometry;
         const intersectedPoly = intersect(answerPoly, questionPoly);
         if (!intersectedPoly) {
