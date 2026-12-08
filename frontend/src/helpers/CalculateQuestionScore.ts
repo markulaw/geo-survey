@@ -106,7 +106,7 @@ export function calculateQuestionScore({
 
   if (
     questionAnswer?.geometry?.type === "Polygon" &&
-    answer?.type === "Polygon"
+    (answer?.type === "Polygon" || answer?.type === "Rectangle")
   ) {
     const answerPoly = answer.geoJSON.geometry;
     const questionPoly = questionAnswer.geometry;

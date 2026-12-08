@@ -28,7 +28,7 @@ const answerSchema = new mongoose.Schema({
             },
             type: {
                 type: String,
-                num: ['Polygon', 'Point', 'LineString', 'Slider', 'Images'],
+                num: ['Polygon', 'Rectangle', 'Point', 'LineString', 'Slider', 'Images'],
                 required: true,
             },
             geoJSON: {

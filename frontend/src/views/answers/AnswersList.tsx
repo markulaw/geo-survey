@@ -696,7 +696,7 @@ const AnswersList = ({ answers, survey }: any) => {
       }
       if (
         questionAnswer?.geometry?.type === "Polygon" &&
-        answer?.type === "Polygon"
+        (answer?.type === "Polygon" || answer?.type === "Rectangle")
       ) {
         let answerPoly = answer.geoJSON.geometry;
         let questionPoly = questionAnswer.geometry;

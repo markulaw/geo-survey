@@ -453,7 +453,7 @@ const Question = ({
             : question?.answerType === "Table"}
           {question?.answerType === "Point"
             ? point
-            : question?.answerType === "Polygon"
+            : (question?.answerType === "Polygon" || question?.answerType === "Rectangle")
             ? area
             : " "}
         </h5>

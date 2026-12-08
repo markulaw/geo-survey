@@ -146,7 +146,7 @@
       },
       {
         "id": 7,
-        "answerType": "Polygon",
+        "answerType": "Rectangle",
         "question": {
           "pl": "Zaznacz obszar dzielnicy Główne Miasto w Gdańsku.",
           "en": "Select the area of the Main City district in Gdańsk."

@@ -119,9 +119,9 @@ const EditMap = ({
 
         map.on("click", lineStringClickHandler);
       } else if (currentAnswerType.current === "Rectangle")
-        editRef.current._toolbars.draw._modes.rectangle.handler.enable();
-      } else if (currentAnswerType.current === "Polygon")
-        editRef.current._toolbars.draw._modes.polygon.handler.enable();      
+          editRef.current._toolbars.draw._modes.rectangle.handler.enable();
+        else if (currentAnswerType.current === "Polygon")
+          editRef.current._toolbars.draw._modes.polygon.handler.enable();      
     } else {
       if (currentAnswerType.current === "LineString") {
         map.off("click", lineStringClickHandler);

@@ -679,7 +679,7 @@ const Survey = () => {
         calculatedMaxScore = maxScorePerQn;
       } else if (
         survey?.questions[questionIndex]?.answer.geometry?.type === "Polygon" &&
-        survey?.questions[questionIndex]?.answer.answerType === "Polygon"
+        (survey?.questions[questionIndex]?.answer.answerType === "Polygon" || survey?.questions[questionIndex]?.answer.answerType === "Rectangle")
       ) {
         let answerPoly = survey?.questions[questionIndex]?.answer.geoJSON;
         let questionPoly = survey?.questions[questionIndex]?.answer.geometry;

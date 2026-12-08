@@ -37,6 +37,7 @@ const answerSchema = new mongoose.Schema({
         type: String,
         num: [
           "Polygon",
+          "Rectangle",
           "Point",
           "LineString",
           "Slider",

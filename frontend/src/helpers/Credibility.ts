@@ -55,7 +55,7 @@ const getAnswerType = (question: any): string => {
 };
 
 const isMapQuestionType = (answerType: string): boolean =>
-    ["Point", "Polygon", "LineString"].includes(answerType);
+    ["Point", "Polygon", "Rectangle", "LineString"].includes(answerType);
 
 const isLineStringQuestion = (answerType: string): boolean =>
     answerType === "LineString";
